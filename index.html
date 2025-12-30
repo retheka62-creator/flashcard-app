@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Flashcard Quiz App</h1>
+
+        <div class="flashcard-container">
+            <div class="flashcard" id="flashcard">
+                <div class="front" id="card-question">Question</div>
+                <div class="back" id="card-answer">Answer</div>
+            </div>
+            <button id="show-answer">Show Answer</button>
+        </div>
+
+        <div class="navigation">
+            <button id="prev">Previous</button>
+            <button id="next">Next</button>
+        </div>
+
+        <div class="manage-flashcards">
+            <h2>Manage Flashcards</h2>
+            <input type="text" id="new-question" placeholder="Question">
+            <input type="text" id="new-answer" placeholder="Answer">
+            <button id="add-card">Add Flashcard</button>
+        </div>
+
+        <div class="edit-delete">
+            <button id="edit-card">Edit Current</button>
+            <button id="delete-card">Delete Current</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
